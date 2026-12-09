@@ -1,0 +1,14 @@
+{
+  "id": "/",
+  "name": "Sambung Belajar",
+  "short_name": "Sambung Belajar",
+  "lang": "ms-MY",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#FFFFFF",
+  "theme_color": "#0B2D6B",
+  "icons": [
+    {"src": "/brand/favicon/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "/brand/favicon/icon-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}
